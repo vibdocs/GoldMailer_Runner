@@ -1,0 +1,60 @@
+{
+  "$schema": "https://apps.vib.tools/schemas/vibtools-app.schema.json",
+  "schemaVersion": 1,
+  "slug": "goldmailer-runner",
+  "name": "GoldMailer Runner",
+  "tagline": "Windows controller, network bridge, and license manager for GoldMailer",
+  "category": "Utilities",
+  "access": "Forge",
+  "icon": "https://raw.githubusercontent.com/vibdocs/GoldMailer_Runner/main/.vibtools/logo.png",
+  "latest": "v1.1.12",
+  "installer": {
+    "type": "powershell",
+    "script": "https://dl.vib.tools/GoldMailer_Runner/installer.ps1"
+  },
+  "docs": {
+    "features": ".vibtools/apps/features.md",
+    "changelog": ".vibtools/apps/changelog.md"
+  },
+  "platforms": [
+    "Windows 10/11"
+  ],
+  "architectures": [
+    "x64"
+  ],
+  "requirements": [
+    "Windows 10 / Windows 11 (64-bit)",
+    "Administrator privileges (UAC)",
+    "Google Chrome 114 (64-bit) for GoldMailer automation",
+    "Active GoldMailer license key"
+  ],
+  "dependencies": [
+    {
+      "name": "Google Chrome 114 (64-bit)",
+      "url": "https://dl.vib.tools/chrome/Google_Chrome_(64bit)_v114.0.5735.199.exe",
+      "version": "114.0.5735.199",
+      "note": "Required browser runtime for GoldMailer automation.",
+      "required": true
+    },
+    {
+      "name": "GoldMailer Core",
+      "url": "https://dl.ha4k.in/Gold/v2.0/GoldMailer.zip",
+      "note": "Target GoldMailer.exe application launched by GoldMailer Runner.",
+      "required": true
+    }
+  ],
+  "links": {
+    "docs": "https://docs.vib.tools/goldmailer-runner",
+    "homepage": "https://vib.tools/"
+  },
+  "versions": {
+    "v1.1.12": {
+      "url": "https://dl.vib.tools/GoldMailer_Runner/v1.1.12/GoldMailer_Runner-v1.1.12-win-x64.zip",
+      "installer": "https://dl.vib.tools/GoldMailer_Runner/v1.1.12/installer.ps1",
+      "size": "28.4 MB",
+      "sha256": "57c9825f0e4e9d1836049c56577ed6b14b38defd30bf6f4b174055f7c364b697",
+      "released_at": "2026-12-03",
+      "channel": "stable"
+    }
+  }
+}

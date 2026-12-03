@@ -21,7 +21,6 @@ __pycache__/
 *.ps1
 .gitea/
 .github/
-.vibtools/apps/
 licenx/
 notes/
 release/
