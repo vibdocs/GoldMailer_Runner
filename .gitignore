@@ -1,0 +1,29 @@
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+.vscode/
+.idea/
+
+# Defense-in-Depth Private Code & Secret Exclusions
+.env
+.env.*
+*.py
+*.pyc
+__pycache__/
+*.pem
+*.key
+*.pfx
+*.exe
+*.zip
+*.ps1
+.gitea/
+.github/
+.vibtools/apps/
+licenx/
+notes/
+release/
+script/
+tests/
