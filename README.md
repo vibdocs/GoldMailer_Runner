@@ -45,7 +45,7 @@
 
 | Capability | What It Does | Why It Matters |
 | :--- | :--- | :--- |
-| **Automated 3-Step Setup** | Configures Chrome 114 (`114.0.5735.199`), extracts GoldMailer Core, and sets up Runner with UAC elevation | Eliminates manual browser version mismatches and driver crash loops |
+| **SHA-256 Verified Quick Install** | One-line `get.vib.tools` PowerShell install (`irm "https://get.vib.tools/goldmailer-runner" | iex`) with checksum verification | Safe, instant setup to Desktop with Companion Tools listed on `apps.vib.tools` |
 | **Single & Multiple Modes** | Launches a tracked single window or spawns unlimited parallel `GoldMailer.exe` instances via **➕ Add App** | Scale workflows cleanly without freezing the Runner UI |
 | **Session Persistence** | Saves validated sessions locally in `%APPDATA%\GoldMailer_Runner\runner_session.json` for automatic startup restore | Skip repetitive key entry on restarts while keeping device slots protected |
 | **Non-Destructive Freeze & Resume** | Pauses active GoldMailer & browser windows (`PAUSED ⏸`) on remote license events without killing open tabs | Protects active work until you re-authenticate and resume in place |
